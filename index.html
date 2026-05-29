@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecnologias de Modelo - Educação em Primeiro Ano</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.min.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🔬 TecnoModelo</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#conceitos">Conceitos</a></li>
+                <li><a href="#interativo">Interativo</a></li>
+                <li><a href="#recursos">Recursos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="inicio" class="hero">
+        <div class="container">
+            <h1>Tecnologias de Modelo</h1>
+            <p>Explorar conceitos fundamentais de modelagem digital e visualização de dados</p>
+            <button class="btn-primary" onclick="document.getElementById('conceitos').scrollIntoView({behavior: 'smooth'})">Começar a Aprender</button>
+        </div>
+    </section>
+
+    <section id="conceitos" class="conceitos">
+        <div class="container">
+            <h2>Conceitos Fundamentais</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <h3>📊 Modelagem de Dados</h3>
+                    <p>Aprenda a organizar e visualizar dados de forma clara e compreensível usando estruturas gráficas.</p>
+                </div>
+                <div class="card">
+                    <h3>🎨 Visualização com p5.js</h3>
+                    <p>Crie visualizações interativas e dinâmicas utilizando a biblioteca p5.js para processamento digital.</p>
+                </div>
+                <div class="card">
+                    <h3>🔧 Modelos 3D e Físicos</h3>
+                    <p>Compreenda como os modelos 3D são criados e utilizados em diferentes áreas da tecnologia.</p>
+                </div>
+                <div class="card">
+                    <h3>💻 Programação Criativa</h3>
+                    <p>Desenvolva habilidades de programação enquanto cria obras visuais e interativas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="interativo" class="interativo">
+        <div class="container">
+            <h2>Demonstração Interativa</h2>
+            <div class="demo-container">
+                <div id="p5-sketch"></div>
+                <div class="controles">
+                    <h3>Controles</h3>
+                    <button class="btn-demo" onclick="mudarModo('geometria')">Geometria</button>
+                    <button class="btn-demo" onclick="mudarModo('particulas')">Partículas</button>
+                    <button class="btn-demo" onclick="mudarModo('onda')">Onda</button>
+                    <button class="btn-demo" onclick="mudarModo('grafico')">Gráfico</button>
+                    <p id="info-modo" class="info">Selecione um modo para começar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="recursos" class="recursos">
+        <div class="container">
+            <h2>Recursos Educativos</h2>
+            <div class="recursos-grid">
+                <div class="recurso-item">
+                    <h3>📚 Tutoriais</h3>
+                    <ul>
+                        <li><a href="#" target="_blank">Introdução ao p5.js</a></li>
+                        <li><a href="#" target="_blank">Criando Formas Geométricas</a></li>
+                        <li><a href="#" target="_blank">Sistemas de Partículas</a></li>
+                    </ul>
+                </div>
+                <div class="recurso-item">
+                    <h3>🎓 Materiais</h3>
+                    <ul>
+                        <li><a href="#" target="_blank">Slides Conceituais</a></li>
+                        <li><a href="#" target="_blank">Exercícios Práticos</a></li>
+                        <li><a href="#" target="_blank">Projetos Propostos</a></li>
+                    </ul>
+                </div>
+                <div class="recurso-item">
+                    <h3>🔗 Links Úteis</h3>
+                    <ul>
+                        <li><a href="https://p5js.org/" target="_blank">Documentação p5.js</a></li>
+                        <li><a href="https://processing.org/" target="_blank">Processing</a></li>
+                        <li><a href="https://github.com/processing/p5.js" target="_blank">Repositório p5.js</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 TecnoModelo - Plataforma Educativa | Desenvolvido para alunos de Primeiro Ano</p>
+    </footer>
+
+    <script src="sketch.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
